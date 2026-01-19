@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+
+        android:layout_width="match_parent"
+
+        android:layout_height="wrap_content"
+
+        android:orientation="vertical"
+
+        android:padding="20dp">
+
+
+        <TextView
+
+            android:layout_width="match_parent"
+
+            android:layout_height="wrap_content"
+
+            android:text="Introduction to Android Development"
+
+            android:textColor="#311B92"
+
+            android:textSize="28sp"
+
+            android:textStyle="bold" />
+
+
+        <TextView
+
+            android:layout_width="match_parent"
+
+            android:layout_height="wrap_content"
+
+            android:layout_marginTop="8dp"
+
+            android:text="Building Your First Mobile App"
+
+            android:textColor="#7E57C2"
+
+            android:textSize="18sp"
+
+            android:textStyle="italic" />
+
+
+        <TextView
+
+            android:layout_width="match_parent"
+
+            android:layout_height="wrap_content"
+
+            android:layout_marginTop="16dp"
+
+            android:text="By Malak Zaharna | Published January 2025"
+
+            android:textColor="#FF8A65"
+
+            android:textSize="14sp"
+            />
+
+
+        <TextView
+
+            android:layout_width="match_parent"
+
+            android:layout_height="1dp"
+
+            android:layout_marginVertical="20dp"
+
+            android:background="#EEEEEE"
+            />
+
+
+        <TextView
+
+            android:layout_width="match_parent"
+
+            android:layout_height="wrap_content"
+
+            android:text="What is Android?"
+
+            android:textColor="#D81B60"
+
+            android:textSize="20sp"
+
+            android:textStyle="bold"
+            />
+
+
+        <TextView
+
+            android:layout_width="match_parent"
+
+            android:layout_height="wrap_content"
+
+            android:layout_marginTop="10dp"
+
+            android:lineSpacingExtra="4dp"
+
+            android:text="Android is an open-source mobile operating system developed by Google. It is based on the Linux kernel and designed primarily for touchscreen mobile devices such as smartphones and tablets.\n\nAndroid provides a rich application framework that allows you to build innovative apps and games for mobile devices in a Java language environment."
+
+            android:textColor="#070000"
+
+            android:textSize="16sp"
+            />
+
+
+        <TextView
+
+            android:layout_width="match_parent"
+
+            android:layout_height="wrap_content"
+
+            android:layout_marginTop="20dp"
+
+            android:text="Key Features"
+
+            android:textColor="#D81B60"
+
+            android:textSize="20sp"
+
+            android:textStyle="bold"
+            />
+
+
+        <TextView
+
+            android:layout_width="match_parent"
+
+            android:layout_height="wrap_content"
+
+            android:layout_marginTop="8dp"
+
+            android:text="• Open Source Platform\n• Large Developer Community\n• Rich UI Components"
+
+            android:textColor="#4CAF50"
+
+            android:textSize="16sp"
+            />
+
+
+        <TextView
+
+            android:layout_width="match_parent"
+
+            android:layout_height="wrap_content"
+
+            android:layout_marginTop="20dp"
+
+            android:text="Learning Android development opens up a world of possibilities for creating mobile applications that can reach millions of users worldwide."
+
+            android:textColor="#424242"
+
+            android:textSize="16sp"
+
+            android:textStyle="italic"
+            />
+
+
+        <TextView
+
+            android:layout_width="match_parent"
+
+            android:layout_height="wrap_content"
+
+            android:layout_marginTop="30dp"
+
+            android:gravity="center"
+
+            android:text="— End of Article —"
+
+            android:textColor="#BDBDBD"
+
+            android:textSize="12sp" />
+
+
+    </LinearLayout>
+</LinearLayout>
